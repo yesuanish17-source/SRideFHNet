@@ -1,0 +1,5 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1-score (%),ROC-AUC (%),PR-AUC (%)
+Logistic Regression,59.61,16.85,58.08,26.13,62.29,18.42
+Random Forest,62.98,19.54,64.49,29.99,68.42,25.98
+Decision Tree,26.02,13.53,93.07,23.63,58.61,17.28
+SRideFHNet,88.14,51.18,77.67,61.71,88.58,53.1
